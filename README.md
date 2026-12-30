@@ -6,7 +6,7 @@ Keep your phone number and favorite social links on one side of a card and your 
 
 ## Install on Android
 
-[Download Flipside 0.4.0 for ARM64 Android](https://github.com/ShadowHexYT/Flipside-releases/releases/download/v0.4.0/app-arm64-v8a-release.apk) · [Release notes and checksum](https://github.com/ShadowHexYT/Flipside-releases/releases/tag/v0.4.0)
+[Download Flipside 0.4.1 for ARM64 Android](https://github.com/ShadowHexYT/Flipside-releases/releases/download/v0.4.1/app-arm64-v8a-release.apk) · [Release notes and checksum](https://github.com/ShadowHexYT/Flipside-releases/releases/tag/v0.4.1)
 
 Open `app-arm64-v8a-release.apk` on an ARM64 phone running Android 7.0 or newer. Install over your existing copy to keep saved cards. Both phones need Flipside for an exchange.
 
